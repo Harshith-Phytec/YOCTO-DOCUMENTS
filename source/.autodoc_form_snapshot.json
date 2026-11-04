@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-11-04 10:15:34",
+  "project_path": "/home/sanjeevi/autodoc/projects/Customizing_U-Boot_and_Kernel_Boot_Arguments",
+  "project_name": "Customizing U-Boot and Kernel Boot Arguments",
+  "data": {
+    "main_content_0_0": "Use this guide to inspect U-Boot environment settings, test kernel command-line changes, and make persistent changes\r\nthrough the Yocto BSP. It covers questions such as: Which U-Boot recipe is used? Where do bootargs come from? How\r\ncan I test a change before saving it? How do I make a reproducible change in my custom layer?",
+    "main_heading_0_0": "Purpose and customer questions",
+    "next": "",
+    "order_0_0": "",
+    "rst_active_index": "0",
+    "rst_file_name_0": "rstfile1",
+    "section_name_0": "",
+    "section_order_0": "0",
+    "slidebar_content_0_0": "",
+    "slidebar_heading_0_0": "",
+    "theme": "sphinx_rtd_theme",
+    "customization": "",
+    "page_width_width": "100",
+    "customization_data": "{\"page_width_width\":\"100%\"}",
+    "pdf_doc_title": "",
+    "team_activity_0": "Prepared By",
+    "team_name_0": "",
+    "team_email_0": "",
+    "team_company_0": "",
+    "pdf_team_data": "[]",
+    "project_path": "/home/sanjeevi/autodoc/projects/Customizing_U-Boot_and_Kernel_Boot_Arguments",
+    "custom_theme": ""
+  },
+  "active_index": "0",
+  "theme": "sphinx_rtd_theme",
+  "customizations": {
+    "page_width_width": "100%"
+  },
+  "pdf_doc_title": "",
+  "pdf_team_data": []
+}
