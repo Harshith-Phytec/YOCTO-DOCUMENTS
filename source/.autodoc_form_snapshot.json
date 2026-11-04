@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-11-03 19:55:45",
+  "project_path": "/home/prasath/autodoc/projects/Yocto_Build_Cleanup_and_Image_Optimization",
+  "project_name": "",
+  "data": {
+    "keys": "116",
+    "rst_active_index": "0",
+    "theme": "sphinx_rtd_theme",
+    "_from_autosave": "True",
+    "customization": "",
+    "page_width_width": "100",
+    "customization_data": "{\"page_width_width\":\"100%\"}",
+    "pdf_doc_title": "\"How TO\" Doc - BSP",
+    "team_activity_0": "Prepared By",
+    "team_name_0": "Pragathi",
+    "team_email_0": "pragathi.s@phytecembedded.in",
+    "team_company_0": "",
+    "pdf_team_data": "[{\"activity\":\"Prepared By\",\"name\":\"Pragathi\",\"email\":\"pragathi.s@phytecembedded.in\",\"company\":\"\"}]",
+    "project_path": "/home/prasath/autodoc/projects/Yocto_Build_Cleanup_and_Image_Optimization",
+    "custom_theme": ""
+  },
+  "active_index": "0",
+  "theme": "sphinx_rtd_theme",
+  "customizations": {
+    "page_width_width": "100%"
+  },
+  "pdf_doc_title": "\"How TO\" Doc - BSP",
+  "pdf_team_data": [
+    {
+      "activity": "Prepared By",
+      "name": "Pragathi",
+      "email": "pragathi.s@phytecembedded.in",
+      "company": ""
+    }
+  ]
+}
