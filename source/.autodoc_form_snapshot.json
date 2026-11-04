@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-11-04 11:29:02",
+  "project_path": "/home/sanjeevi/autodoc/projects/Developing_and_Testing_Recipe_Changes_Using_devtool",
+  "project_name": "Developing and Testing Recipe Changes Using devtool",
+  "data": {
+    "main_content_0_0": "devtool provides a controlled workspace for modifying, building, testing and exporting changes to a Yocto recipe. It helps avoid editing\r\nthe source fetched under tmp/work, which can be regenerated during builds or cleaning operations.",
+    "main_heading_0_0": "Purpose and customer questions",
+    "next": "",
+    "order_0_0": "",
+    "rst_active_index": "0",
+    "rst_file_name_0": "rstfile1",
+    "section_name_0": "",
+    "section_order_0": "0",
+    "slidebar_content_0_0": "",
+    "slidebar_heading_0_0": "",
+    "theme": "sphinx_rtd_theme",
+    "customization": "",
+    "page_width_width": "100",
+    "customization_data": "{\"page_width_width\":\"100%\"}",
+    "pdf_doc_title": "",
+    "team_activity_0": "Prepared By",
+    "team_name_0": "",
+    "team_email_0": "",
+    "team_company_0": "",
+    "pdf_team_data": "[]",
+    "project_path": "/home/sanjeevi/autodoc/projects/Developing_and_Testing_Recipe_Changes_Using_devtool",
+    "custom_theme": ""
+  },
+  "active_index": "0",
+  "theme": "sphinx_rtd_theme",
+  "customizations": {
+    "page_width_width": "100%"
+  },
+  "pdf_doc_title": "",
+  "pdf_team_data": []
+}
