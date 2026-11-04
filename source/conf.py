@@ -31,6 +31,8 @@ html_static_path = ['_static']
 
 html_title = 'Device Tree, Pin Multiplexing and Peripheral'
 
+html_logo = '_static/project_logo.svg'
+
 # Generated RST files: rstfile1
 
 html_css_files = ['custom_overrides.css']
