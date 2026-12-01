@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-11-23 12:07:44",
+  "project_path": "/home/saswati/autodoc/projects/Customizing_Device_Tree_and_Applying_Changes",
+  "project_name": "Customizing Device Tree and Applying Changes",
+  "data": {
+    "next": "/?skip_splash=1",
+    "rst_active_index": "0",
+    "rst_file_name_0": "",
+    "section_name_0": "",
+    "section_order_0": "",
+    "rst_restored_flag": "1",
+    "theme": "alabaster"
+  },
+  "active_index": "0",
+  "theme": "sphinx_rtd_theme",
+  "customizations": {
+    "page_width_width": "100%"
+  },
+  "pdf_doc_title": "Customizing Device Tree and Applying Changes",
+  "pdf_team_data": [
+    {
+      "activity": "Prepared By",
+      "name": "Saswati Nayak",
+      "email": "saswati.n@phytecembedded.in",
+      "company": "PHYTEC Embedded Pvt. Ltd."
+    }
+  ]
+}
