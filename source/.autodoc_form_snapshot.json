@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-11-24 15:44:30",
+  "project_path": "/home/saswati/autodoc/projects/Installing_Custom_Files_Scripts_and_Configuration",
+  "project_name": "Installing Custom Files, Scripts and Configuration",
+  "data": {
+    "keys": "102",
+    "rst_active_index": "0",
+    "theme": "sphinx_rtd_theme"
+  },
+  "active_index": "0",
+  "theme": "sphinx_rtd_theme",
+  "customizations": {
+    "page_width_width": "100%"
+  },
+  "pdf_doc_title": "Installing Custom Files, Scripts and Configuration",
+  "pdf_team_data": [
+    {
+      "activity": "Prepared By",
+      "name": "Saswati Nayak",
+      "email": "saswati.n@phytecembedded.in",
+      "company": "PHYTEC Embedded Pvt. Ltd."
+    }
+  ]
+}
