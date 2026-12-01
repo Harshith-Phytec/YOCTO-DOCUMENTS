@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-11-24 16:30:29",
+  "project_path": "/home/saswati/autodoc/projects/Writing_and_Extending_BitBake_Recipes",
+  "project_name": "Writing and Extending BitBake Recipes",
+  "data": {
+    "keys": "104",
+    "rst_active_index": "0",
+    "theme": "sphinx_rtd_theme"
+  },
+  "active_index": "0",
+  "theme": "sphinx_rtd_theme",
+  "customizations": {
+    "page_width_width": "100%"
+  },
+  "pdf_doc_title": "Writing and Extending BitBake Recipes",
+  "pdf_team_data": [
+    {
+      "activity": "Prepared By",
+      "name": "Saswati Nayak",
+      "email": "saswati.n@phytecembedded.in",
+      "company": "PHYTEC Embedded Pvt. Ltd."
+    }
+  ]
+}
