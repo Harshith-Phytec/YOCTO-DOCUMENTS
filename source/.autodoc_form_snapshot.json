@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-11-24 15:31:33",
+  "project_path": "/home/saswati/autodoc/projects/Adding_Custom_Users_Groups_and_File_Permissions",
+  "project_name": "",
+  "data": {
+    "keys": "100",
+    "rst_active_index": "0",
+    "theme": "sphinx_rtd_theme"
+  },
+  "active_index": "0",
+  "theme": "sphinx_rtd_theme",
+  "customizations": {
+    "page_width_width": "100%"
+  },
+  "pdf_doc_title": "Adding Custom Users, Groups and File Permissions",
+  "pdf_team_data": [
+    {
+      "activity": "Prepared By",
+      "name": "Saswati Nayak",
+      "email": "saswati.n@phytecembedded.in",
+      "company": "PHYTEC Embedded Pvt. Ltd."
+    }
+  ]
+}
