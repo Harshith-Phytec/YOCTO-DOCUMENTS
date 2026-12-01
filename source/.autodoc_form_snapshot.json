@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-11-23 11:42:52",
+  "project_path": "/home/saswati/autodoc/projects/Adding_an_Out-of-Tree_Kernel_Module",
+  "project_name": "Customizing Device Tree and Applying Changes",
+  "data": {
+    "next": "",
+    "rst_active_index": "0",
+    "rst_restored_flag": "1",
+    "theme": "alabaster"
+  },
+  "active_index": "0",
+  "theme": "alabaster",
+  "customizations": {
+    "page_width_width": "100%"
+  },
+  "pdf_doc_title": "Adding a New Machine Configuration in Yocto",
+  "pdf_team_data": [
+    {
+      "activity": "Prepared By",
+      "name": "Saswati Nayak",
+      "email": "saswati.n@phytecembedded.in",
+      "company": "PHYTEC Embedded Pvt. Ltd."
+    }
+  ]
+}
